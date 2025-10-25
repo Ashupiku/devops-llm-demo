@@ -1,0 +1,34 @@
+{
+    "Table": {
+        "AttributeDefinitions": [
+            {
+                "AttributeName": "docId",
+                "AttributeType": "S"
+            }
+        ],
+        "TableName": "DevopsDemoDocs",
+        "KeySchema": [
+            {
+                "AttributeName": "docId",
+                "KeyType": "HASH"
+            }
+        ],
+        "TableStatus": "ACTIVE",
+        "CreationDateTime": "2025-10-25T01:52:16.418000+00:00",
+        "ProvisionedThroughput": {
+            "NumberOfDecreasesToday": 0,
+            "ReadCapacityUnits": 1,
+            "WriteCapacityUnits": 1
+        },
+        "TableSizeBytes": 0,
+        "ItemCount": 0,
+        "TableArn": "arn:aws:dynamodb:us-east-1:109088119640:table/DevopsDemoDocs",
+        "TableId": "e68c87dd-8fe2-4d64-ae4e-28f738ff9d64",
+        "DeletionProtectionEnabled": false,
+        "WarmThroughput": {
+            "ReadUnitsPerSecond": 1,
+            "WriteUnitsPerSecond": 1,
+            "Status": "ACTIVE"
+        }
+    }
+}
